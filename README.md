@@ -1,3 +1,132 @@
+# Blogy
+
+Blogy es una aplicación web desarrollada con **Yii2 Framework** que simula el funcionamiento de un blog moderno mediante la integración de vistas personalizadas, gestión de usuarios y control de acceso basado en roles.
+
+El proyecto toma como base la plantilla **Yii2 Basic**, pero incorpora una estructura más cercana a una aplicación real mediante la adaptación de plantillas HTML, personalización de rutas, uso de Bootstrap 5 y administración de permisos con Webvimark RBAC.
+
+## Características
+
+* Sistema de autenticación de usuarios.
+* Gestión de roles y permisos mediante Webvimark RBAC.
+* Interfaz responsive desarrollada con Bootstrap 5.
+* Integración con base de datos MySQL.
+* Rutas personalizadas para una experiencia más cercana a un blog real.
+* Arquitectura MVC utilizando Yii2 Framework.
+* Vistas adaptadas a partir de plantillas HTML.
+* Organización modular mediante controladores, modelos y widgets reutilizables.
+
+## Tecnologías
+
+| Tecnología     | Uso                     |
+| -------------- | ----------------------- |
+| PHP            | Backend                 |
+| Yii2 Framework | Framework principal     |
+| MySQL          | Base de datos           |
+| Bootstrap 5    | Diseño responsivo       |
+| Webvimark RBAC | Control de acceso       |
+| Composer       | Gestión de dependencias |
+
+## Instalación
+
+### Clonar repositorio
+
+```bash
+git clone https://github.com/BlackFenix937/Blogy.git
+cd Blogy
+```
+
+### Instalar dependencias
+
+```bash
+composer install
+```
+
+### Configurar la base de datos
+
+Editar:
+
+```php
+config/db.php
+```
+
+Ejemplo:
+
+```php
+return [
+    'class' => 'yii\db\Connection',
+    'dsn' => 'mysql:host=localhost;dbname=blogy',
+    'username' => 'root',
+    'password' => '',
+    'charset' => 'utf8',
+];
+```
+
+### Ejecutar migraciones
+
+```bash
+php yii migrate
+```
+
+### Iniciar servidor
+
+```bash
+php yii serve
+```
+
+Abrir:
+
+```text
+http://localhost:8080
+```
+
+## Estructura del proyecto
+
+```text
+Blogy/
+│
+├── assets/
+├── commands/
+├── config/
+├── controllers/
+├── models/
+├── views/
+├── widgets/
+├── web/
+└── tests/
+```
+
+## Control de acceso
+
+El proyecto utiliza Webvimark RBAC para la administración de usuarios, roles y permisos, permitiendo restringir funcionalidades según el nivel de acceso asignado.
+
+## Objetivo
+
+Este proyecto fue desarrollado con fines académicos y de aprendizaje para reforzar conocimientos en:
+
+* Desarrollo web con Yii2.
+* Arquitectura MVC.
+* Gestión de usuarios y autenticación.
+* Control de acceso basado en roles.
+* Integración con bases de datos relacionales.
+* Diseño responsivo con Bootstrap 5.
+
+## Autor
+
+**BlackFenix937** || **Andy de Jesús González Alcázar**
+
+## Licencia
+
+Proyecto desarrollado con fines educativos y de práctica.
+
+
+# Documentación Oficial de Yii2
+
+> Esta aplicación fue desarrollada sobre la plantilla oficial Yii2 Basic Project Template. La documentación original puede consultarse en:
+>
+> https://www.yiiframework.com/
+
+<summary>Ver documentación original de Yii2</summary>
+
 <p align="center">
     <a href="https://github.com/yiisoft" target="_blank">
         <img src="https://avatars0.githubusercontent.com/u/993323" height="100px">
